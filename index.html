@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈豪是我男神！</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+
+        body {
+            background-color: #ffe6f0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .title {
+            font-size: 42px;
+            color: #ff5c8a;
+            margin: 30px 0;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: #993366;
+            margin-bottom: 40px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 280px;
+            /* 悬停动画基础 */
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        /* ———— 鼠标悬停效果：放大 + 高亮 + 上浮 ———— */
+        .card:hover {
+            transform: scale(1.08) translateY(-6px);
+            box-shadow: 0 12px 25px rgba(255, 92, 138, 0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: 320px;
+            border-radius: 10px;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.3s ease;
+        }
+
+        /* 图片也跟着轻微放大，更有层次感 */
+        .card:hover img {
+            transform: scale(1.04);
+        }
+
+        .card p {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .heart {
+            color: red;
+            font-size: 30px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="title">✨ 陈豪是我男神 ✨</h1>
+    <p class="subtitle">全宇宙最帅的男人就是他！</p>
+
+    <div class="gallery">
+        <!-- 搞笑贴图 1 -->
+        <div class="card">
+            <img src="./Image_1782203969711_73.jpg" alt="陈豪搞笑表情包">
+            <p>豪仔宝宝在画画呢</p>
+        </div>
+
+        <!-- 搞笑贴图 2 -->
+        <div class="card">
+            <img src="./1782204213204.png" alt="陈豪搞笑">
+            <p>男神搞笑起来超可爱！</p>
+        </div>
+
+        <!-- 搞笑贴图 3 -->
+        <div class="card">
+            <img src="./Image_1782203929139_224.jpg" alt="陈豪搞笑">
+            <p>帅到流水啊！</p>
+        </div>
+
+        <!-- 搞笑贴图 4 -->
+        <div class="card">
+            <img src="./Image_1782204011407_844.jpg" alt="陈豪搞笑">
+            <p>这是我女神南昌赵丽颖</p>
+        </div>
+    </div>
+
+    <div class="heart">❤️❤️❤️</div>
+
+</body>
+</html>
